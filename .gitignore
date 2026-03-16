@@ -1,0 +1,21 @@
+# Virtual environment
+.env
+.venv
+env/
+venv/
+
+# Datasets
+data/
+*.pth
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+#IDEs
+.vscode/
+.history/
+
+#OS
+Thumbs.db
+desktop.ini
