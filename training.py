@@ -71,7 +71,7 @@ def train_model():
             running_loss += loss.item()
         print(f"Época {epoch+1}/10 - Error promedio: {running_loss/len(train_loader):.4f}")
 
-    # Generacion de archivo .pth
+    # Generacion del archivo .pth
     print("Guardando el modelo...")
     torch.save(model.state_dict(), "improved_mnist_model.pth")
     print("¡Archivo 'improved_mnist_model.pth' generado con éxito!")

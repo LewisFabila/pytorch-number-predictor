@@ -45,7 +45,7 @@ model = ImprovedNN().to(device)
 model.load_state_dict(torch.load("improved_mnist_model.pth", map_location=device))
 model.eval()
 
-# Interfaz Gráfica con Tkinter
+# Interfaz gráfica con Tkinter
 class DrawingApp:
     def __init__(self, root):
         self.root = root
@@ -88,7 +88,7 @@ class DrawingApp:
         self.canvas.create_oval(x1, y1, x2, y2, fill="white", outline="white")
         self.draw_pil.ellipse([x1, y1, x2, y2], fill="white")
         
-        # DESCOMENTAR ESTA LÍNEA SI QUIERES PREDICCIÓN EN TIEMPO REAL (PUEDE SER LENTO)
+        # DESCOMENTA LA SIGUIENTE LÍNEA SI QUIERES HACER PREDICCIONES EN TIEMPO REAL (PUEDE SER LENTO AL CONSUMIR MAS RECURSOS)
         # self.predict()
 
     def clear_canvas(self):
@@ -109,7 +109,7 @@ class DrawingApp:
             output = model(img_tensor)
             prediction = output.argmax(dim=1).item()
             
-        # Actualizar prediccion
+        # Actualizar la prediccion
         self.label_prediction.config(text=f"Predicción: {prediction}")
 
 if __name__ == "__main__":
